@@ -1,16 +1,16 @@
 player_id,web_name,position,cost,next_mu,horizon_u,p_start,delta,tag,incoming,strategy,as_of
-115,De Cuyper,DEF,56,2.6348,14.16,0.48,5.3901,essential,"Konsa, M.Sangaré, Trafford, Vuskovic",balanced,2026-12-03T14:05:38.478439+00:00
-411,Haaland,FWD,157,4.0496,19.1806,0.48,5.3892,essential,"Barry, Gabriel, Guéhi, Gvardiol, Trafford, Wirtz",balanced,2026-12-03T14:05:38.478439+00:00
-78,Kroupi.Jr,MID,73,3.8788,17.4676,0.72,5.2432,essential,"Konsa, Silva, Wirtz",balanced,2026-12-03T14:05:38.478439+00:00
-379,Isak,FWD,95,2.7552,15.5406,0.48,4.5145,essential,"Barry, Trafford, Wirtz",balanced,2026-12-03T14:05:38.478439+00:00
-124,Groß,MID,64,2.5996,13.7366,0.48,2.56,essential,"Konsa, O.Dango, Trafford, Vuskovic",balanced,2026-12-03T14:05:38.478439+00:00
-87,Ajer,DEF,46,1.3884,9.936,0.48,2.0924,essential,"Konsa, M.Sangaré, O.Dango, Silva, Trafford",balanced,2026-12-03T14:05:38.478439+00:00
-25,Gyökeres,FWD,70,2.9884,14.5973,0.72,2.0702,essential,"Barry, Konsa, O.Dango, Silva",balanced,2026-12-03T14:05:38.478439+00:00
-332,Justin,DEF,46,2.3352,9.4969,0.48,2.0397,essential,"Konsa, M.Sangaré, O.Dango, Silva, Trafford",balanced,2026-12-03T14:05:38.478439+00:00
-68,Tavernier,MID,69,3.0332,13.7703,0.48,2.0397,essential,"Konsa, M.Sangaré, O.Dango, Silva, Trafford",balanced,2026-12-03T14:05:38.478439+00:00
-109,Verbruggen,GKP,48,3.5784,18.3894,0.85,1.5386,marginal,"Gomez, Konsa, Roefs, Trafford",balanced,2026-12-03T14:05:38.478439+00:00
-15,Ødegaard,MID,67,2.886,14.0532,0.48,1.3661,marginal,"Konsa, M.Sangaré, O.Dango, White",balanced,2026-12-03T14:05:38.478439+00:00
-572,Tzolakis,GKP,47,3.1232,14.6966,0.85,1.2559,marginal,"Konsa, Lavia, Trafford",balanced,2026-12-03T14:05:38.478439+00:00
-6,Saliba,DEF,59,2.752,12.8578,0.45,1.2559,marginal,"Konsa, Lavia, Trafford",balanced,2026-12-03T14:05:38.478439+00:00
-290,Slater,MID,45,1.3652,6.4144,0.48,1.2559,marginal,"Konsa, Lavia, Trafford",balanced,2026-12-03T14:05:38.478439+00:00
-60,Hill,DEF,58,2.932,12.9898,0.48,0.1829,interchangeable,"Lavia, Roefs, Silva",balanced,2026-12-03T14:05:38.478439+00:00
+78,Kroupi.Jr,MID,73,3.2168,17.0888,0.72,2.9472,essential,"Barry, Kipré, Tavernier, Tzolakis",balanced,2026-12-11T05:16:23.302986+00:00
+411,Haaland,FWD,158,3.6556,18.9004,0.48,2.2365,essential,"Evanilson, Gabriel, Gvardiol, Kelleher, Saliba, Thiago",balanced,2026-12-11T05:16:23.302986+00:00
+379,Isak,FWD,94,3.4416,15.9604,0.48,2.1582,essential,"Barry, Evanilson, Martinez, Saliba",balanced,2026-12-11T05:16:23.302986+00:00
+272,Kusi-Asare,FWD,42,0.4576,2.0695,0.1,1.6902,marginal,"Tzolakis, Van den Berg, Walle Egeli",balanced,2026-12-11T05:16:23.302986+00:00
+57,Petrović,GKP,45,2.1336,12.5797,0.85,1.6859,marginal,"Tzolakis, Van den Berg",balanced,2026-12-11T05:16:23.302986+00:00
+10,White,DEF,52,2.162,12.0829,0.48,1.6859,marginal,"Tzolakis, Van den Berg",balanced,2026-12-11T05:16:23.302986+00:00
+115,De Cuyper,DEF,57,3.3772,14.9058,0.48,1.4927,marginal,"Barry, Kipré, Tzolakis, Vuskovic",balanced,2026-12-11T05:16:23.302986+00:00
+124,Groß,MID,64,3.044,14.0411,0.48,0.7835,marginal,"O.Dango, Vuskovic",balanced,2026-12-11T05:16:23.302986+00:00
+368,Szoboszlai,MID,69,3.0228,13.7746,0.48,0.2551,interchangeable,"Gvardiol, Martinez, O.Dango",balanced,2026-12-11T05:16:23.302986+00:00
+109,Verbruggen,GKP,48,4.166,18.9241,0.85,0.1437,interchangeable,"A.Becker, Barry, Kipré, O.Dango, Tzolakis, Vuskovic",balanced,2026-12-11T05:16:23.302986+00:00
+366,Wirtz,MID,80,3.1124,14.6417,0.48,0.1088,interchangeable,"Barry, O.Dango, Tzolakis",balanced,2026-12-11T05:16:23.302986+00:00
+15,Ødegaard,MID,66,2.436,13.5821,0.48,0.0862,interchangeable,"Martinez, O.Dango",balanced,2026-12-11T05:16:23.302986+00:00
+31,Konsa,DEF,48,2.042,11.8733,0.48,0.0557,interchangeable,"Justin, Tzolakis",balanced,2026-12-11T05:16:23.302986+00:00
+60,Hill,DEF,58,2.3724,12.7174,0.48,-0.1324,interchangeable,"Barry, Gvardiol, Kipré, Tzolakis",balanced,2026-12-11T05:16:23.302986+00:00
+87,Ajer,DEF,46,2.5488,10.7414,0.48,-1.0959,interchangeable,"Gvardiol, Kelleher, Kipré",balanced,2026-12-11T05:16:23.302986+00:00
