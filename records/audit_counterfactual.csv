@@ -1,3 +1,3 @@
 player_id,web_name,action,delta,baseline_u,alt_u,strategy,as_of
-411,Haaland,exclude,2.2365,169.9104,167.6739,balanced,2026-12-11T05:16:23.302986+00:00
-411,Haaland,lock,0.0,169.9104,169.9104,balanced,2026-12-11T05:16:23.302986+00:00
+411,Haaland,exclude,2.2969,172.4132,170.1163,balanced,2026-12-17T12:02:57.509419+00:00
+411,Haaland,lock,0.0,172.4132,172.4132,balanced,2026-12-17T12:02:57.509419+00:00
