@@ -1,16 +1,16 @@
 player_id,web_name,position,cost,next_mu,horizon_u,p_start,delta,tag,incoming,strategy,as_of
-411,Haaland,FWD,159,5.444,26.034,0.68,10.1628,essential,"Isak, Raya, Rogers, Vuskovic",balanced,2026-12-24T12:55:52.771310+00:00
-15,Ødegaard,MID,68,4.5664,20.7549,0.68,5.3381,essential,Barnes,balanced,2026-12-24T12:55:52.771310+00:00
-83,Valdimarsson,GKP,44,4.7888,20.6768,0.85,4.8286,essential,"Martinez, Muharemović",balanced,2026-12-24T12:55:52.771310+00:00
-366,Wirtz,MID,81,3.8724,20.5504,0.68,4.3252,essential,Rogers,balanced,2026-12-24T12:55:52.771310+00:00
-4,Gabriel,DEF,83,4.508,19.1902,0.68,3.4079,essential,"Kroupi.Jr, Vuskovic",balanced,2026-12-24T12:55:52.771310+00:00
-115,De Cuyper,DEF,58,4.7896,20.2945,0.68,3.3733,essential,Vuskovic,balanced,2026-12-24T12:55:52.771310+00:00
-124,Groß,MID,64,4.3608,19.2059,0.68,3.1333,essential,"Barnes, Vuskovic",balanced,2026-12-24T12:55:52.771310+00:00
-346,Calvert-Lewin,FWD,65,4.1192,17.489,0.68,2.3255,essential,"Evanilson, Muharemović",balanced,2026-12-24T12:55:52.771310+00:00
-86,Lewis-Potter,MID,57,3.74,16.2029,0.68,1.2423,marginal,Ndiaye,balanced,2026-12-24T12:55:52.771310+00:00
-127,Gomez,MID,51,3.8308,16.5714,0.68,0.9878,marginal,"Enciso, Vuskovic",balanced,2026-12-24T12:55:52.771310+00:00
-249,Barry,FWD,57,3.5228,15.4477,0.68,0.521,marginal,"Evanilson, Justin",balanced,2026-12-24T12:55:52.771310+00:00
-362,Jacquet,DEF,53,3.084,16.1102,0.68,0.3505,interchangeable,Hall,balanced,2026-12-24T12:55:52.771310+00:00
-566,Silva,DEF,53,3.3916,16.2585,0.68,0.3166,interchangeable,Hall,balanced,2026-12-24T12:55:52.771310+00:00
-572,Tzolakis,GKP,47,3.3744,17.1408,0.85,0.253,interchangeable,"Muharemović, Trafford",balanced,2026-12-24T12:55:52.771310+00:00
-60,Hill,DEF,60,3.2208,16.3172,0.68,0.2231,interchangeable,Muharemović,balanced,2026-12-24T12:55:52.771310+00:00
+115,De Cuyper,DEF,58,4.1692,20.1758,0.68,3.7556,essential,"Bogle, Martinez, Vuskovic",balanced,2026-12-27T21:40:10.092339+00:00
+379,Isak,FWD,91,4.3812,23.2457,0.68,2.8583,essential,"Barry, Bogle, Gabriel",balanced,2026-12-27T21:40:10.092339+00:00
+411,Haaland,FWD,159,5.5904,25.1337,0.68,2.6027,essential,"A.Becker, Gabriel, Gibbs-White, Hill, N.Jackson, Vuskovic",balanced,2026-12-27T21:40:10.092339+00:00
+15,Ødegaard,MID,68,4.6736,20.2812,0.68,1.5523,marginal,"Bogle, Hill, Lewis-Potter",balanced,2026-12-27T21:40:10.092339+00:00
+366,Wirtz,MID,81,4.0328,21.1053,0.68,1.2434,marginal,"Gabriel, Janelt",balanced,2026-12-27T21:40:10.092339+00:00
+572,Tzolakis,GKP,47,3.3124,17.5818,0.85,0.7221,marginal,"Bogle, Slater, Verbruggen",balanced,2026-12-27T21:40:10.092339+00:00
+82,Kelleher,GKP,50,4.042,16.4742,0.85,0.625,marginal,Martinez,balanced,2026-12-27T21:40:10.092339+00:00
+566,Silva,DEF,53,3.704,16.7033,0.68,0.5083,marginal,"Bogle, Slater, Vuskovic",balanced,2026-12-27T21:40:10.092339+00:00
+124,Groß,MID,64,4.0792,19.1666,0.68,0.2255,interchangeable,"Bogle, Lewis-Potter, Vuskovic",balanced,2026-12-27T21:40:10.092339+00:00
+68,Tavernier,MID,67,3.6928,17.3265,0.68,-1.4023,interchangeable,"Bogle, Hill, Lewis-Potter",balanced,2026-12-27T21:40:10.092339+00:00
+346,Calvert-Lewin,FWD,65,3.9976,17.4495,0.68,-1.4909,interchangeable,"Barry, Hill",balanced,2026-12-27T21:40:10.092339+00:00
+87,Ajer,DEF,47,3.362,13.6036,0.68,-2.134,interchangeable,"Bogle, Slater, Vuskovic",balanced,2026-12-27T21:40:10.092339+00:00
+362,Jacquet,DEF,53,2.9404,16.2574,0.68,-2.2729,interchangeable,"Bogle, Slater, Vuskovic",balanced,2026-12-27T21:40:10.092339+00:00
+332,Justin,DEF,46,2.8996,12.4464,0.68,-2.2729,interchangeable,"Bogle, Slater, Vuskovic",balanced,2026-12-27T21:40:10.092339+00:00
+127,Gomez,MID,51,3.4168,16.3889,0.68,-2.2729,interchangeable,"Bogle, Slater, Vuskovic",balanced,2026-12-27T21:40:10.092339+00:00
